@@ -1,0 +1,16 @@
+{
+  "name": "serveur",
+  "version": "1.0.0",
+  "description": "Serveur node js pour le webrtc",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "lucas",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.15.0"
+  },
+  "devDependencies": {}
+}
